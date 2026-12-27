@@ -1,0 +1,8 @@
+libglib2.0-0
+libgl1
+libgles2
+libegl1
+libxcb1
+libxext6
+libx11-6
+ffmpeg
