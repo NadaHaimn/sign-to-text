@@ -19,7 +19,7 @@ pip install -r requirements.txt
 ```bash
 uvicorn main:app --reload --host 0.0.0.0 --port 8000
 ```
-4. Send a `POST /predict` with a `video` file (form multipart) to get a JSON response `{label, score}`.
+4. Send a `POST /predict` with a `file` file (form multipart) to get a JSON response `{label, score}`.
 
 Notes
 - This is intentionally simple. If your model expects sequences of frames or special preprocessing, you can expand `predict.py` and `utils.py` accordingly.
