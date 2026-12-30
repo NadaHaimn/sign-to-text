@@ -1,5 +1,10 @@
 # Simple project layout for using the trained model
 
+[![Live HF Space](https://img.shields.io/badge/🤗_Live_Demo-Hugging_Face_Space-FFD21E?style=for-the-badge)](https://huggingface.co/spaces/NadaHaimn/arabic-sign-to-text)
+
+> **Try it live:** https://huggingface.co/spaces/NadaHaimn/arabic-sign-to-text
+
+
 Structure
 - `data/` — put your `.keras` or `.h5` model and `label_map_arabic.json` here
 - `main.py` — FastAPI app with single `/predict` endpoint that accepts a video upload
